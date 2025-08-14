@@ -19,5 +19,3 @@ My work focused on transforming raw transactional data into actionable business 
 ### 3. Data Preparation & Loyalty Scoring
 * Created a Python script (`serialize.py`) to parse complex data and prepare a clean, relational `product_category_map` table for robust category analysis.
 * Implemented a sophisticated SQL query (`wowo.sql`) to compute a quantifiable customer loyalty score based on order frequency and reorder recency, enabling precise customer segmentation.
-
-## Repository Structure
